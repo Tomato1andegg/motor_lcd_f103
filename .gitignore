@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# CLion / CMake local build folders
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# Generated firmware artifacts
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Local editor settings
+.idea/
+.vscode/
+
+# Temporary logs
+*.log
