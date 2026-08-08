@@ -158,6 +158,16 @@ cmake --build --preset Debug
 
 电机接入后，系统会根据不同输入波形改变 PWM 占空比，DRV8833 输出等效电压驱动电机，编码器反馈转速。电脑端可以同步保存时间、电压、占空比和转速数据，用于后续绘图、拟合和参数辨识。
 
+## 项目例图
+
+### 系统连接示意
+
+<img src="pic/sys_sympol.png" alt="系统连接示意图" width="520">
+
+### TFTLCD 显示效果
+
+<img src="pic/lcd.png" alt="TFTLCD 显示效果" width="520">
+
 ## 注意事项
 
 - 电机电源和 STM32 必须共地。
