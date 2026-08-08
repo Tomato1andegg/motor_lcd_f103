@@ -21,3 +21,4 @@ compile_commands.json
 
 # Temporary logs
 *.log
+*.inspect.ndjson
